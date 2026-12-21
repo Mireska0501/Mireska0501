@@ -2,6 +2,9 @@
 
 M.Eng. Computer Engineering @ KMUTT (Bangkok) · B.Sc. (Hons) Computer Networks @ LJMU
 
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=Mireska0501&show_icons=true&theme=default)](https://github.com/Mireska0501)
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mireska0501&layout=compact)](https://github.com/Mireska0501)
+
 I build things at the intersection of **AI in education, data, and systems** — and I used to wire fire-alarm and CO₂ suppression systems into data centres, so I care about the details that keep real systems safe.
 
 ## What I'm working on
