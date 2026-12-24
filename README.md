@@ -21,10 +21,10 @@ I build things at the intersection of **AI in education, data, and systems** —
 | [rag-chatbot](https://github.com/Mireska0501/rag-chatbot) | Extractive TF-IDF Q&A over my thesis & paper — no API key, no LLM, quotes its sources |
 | [llm-eval-kit](https://github.com/Mireska0501/llm-eval-kit) | SymPy ground-truth harness for evaluating LLMs on symbolic math |
 | [etl-data-pipeline](https://github.com/Mireska0501/etl-data-pipeline) | Messy CSVs → clean SQLite + reports: validation, quarantine, dedupe, run manifest |
-| [network-log-analyzer](https://github.com/Mireska0501/network-log-analyzer) | Brute-force & port-scan detection from SSH auth and firewall logs |
-| [databricks-lakebase-starter](https://github.com/Mireska0501/databricks-lakebase-starter) | Databricks Lakebase starter from my AppQuest journey — CLI setup, Postgres demo, Streamlit app |
+| [myansec](https://github.com/Mireska0501/myansec) | Burmese-language AI security scanner — 13 rules, web checks, Burmese findings + fixes |
+| [factortutor-game](https://github.com/Mireska0501/factortutor-game) | Factor Tutor — my thesis tutor as a game: liberate Thailand's 77 provinces with polynomial factorization |
 
-More on my profile: [job-application-tracker](https://github.com/Mireska0501/job-application-tracker), [network-audit-tool](https://github.com/Mireska0501/network-audit-tool), [campus-server-farm-dmz](https://github.com/Mireska0501/campus-server-farm-dmz), [ai-fire-smoke-detector](https://github.com/Mireska0501/ai-fire-smoke-detector), [fire-suppression-planner](https://github.com/Mireska0501/fire-suppression-planner), [fire-alarm-log-analyzer](https://github.com/Mireska0501/fire-alarm-log-analyzer).
+More on my profile: [job-application-tracker](https://github.com/Mireska0501/job-application-tracker), [network-audit-tool](https://github.com/Mireska0501/network-audit-tool), [network-log-analyzer](https://github.com/Mireska0501/network-log-analyzer), [databricks-lakebase-starter](https://github.com/Mireska0501/databricks-lakebase-starter), [campus-server-farm-dmz](https://github.com/Mireska0501/campus-server-farm-dmz), [ai-fire-smoke-detector](https://github.com/Mireska0501/ai-fire-smoke-detector), [fire-suppression-planner](https://github.com/Mireska0501/fire-suppression-planner), [fire-alarm-log-analyzer](https://github.com/Mireska0501/fire-alarm-log-analyzer).
 
 ## Research
 
@@ -40,4 +40,4 @@ Python · SymPy · FastAPI · React · TypeScript · PostgreSQL · SQL · Docker
 - LinkedIn: [linkedin.com/in/ye-khaung-a3b7711b7](https://www.linkedin.com/in/ye-khaung-a3b7711b7)
 - Google Scholar: [Ye Khaung](https://scholar.google.com/citations?view_op=list_works&hl=en&user=k2Ma8V8AAAAJ)
 
-📍 Bangkok, Thailand — open to remote roles in data, AI evaluation, and software engineering.
+📍 Bangkok, Thailand — open to remote roles in data, AI evaluation, and SME task creation.
